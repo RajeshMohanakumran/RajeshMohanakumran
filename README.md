@@ -3,13 +3,18 @@ $ whoami
 Rajesh M
 
 $ cat about.txt
-Recent B.Tech graduate in AI & Data Science with hands-on experience building production-grade GenAI systems. Rajesh has engineered a multi-agent AutoML system achieving 5 × faster convergence at 98.5% accuracy and developed a proactive AI task agent with real-time scheduling and autonomous decision-making. He is eager to contribute to early-stage startups in Bangalore by building enterprise-grade AI agent systems.
+Recent B.Tech graduate in AI & Data Science with hands-on experience building production-grade GenAI systems. 
+Rajesh has engineered a multi-agent AutoML system achieving 5 × faster convergence at 98.5% accuracy and developed 
+a proactive AI task agent with real-time scheduling and autonomous decision-making. He is eager to contribute to 
+early-stage startups in Bangalore by building enterprise-grade AI agent systems.
 
 $ pwd
 Tamilnadu, India @ Not specified (seeking internship)
 
 $ ls skills/
-GenAI & LLMs | LangChain | LangGraph | RAG | FAISS | Groq | HuggingFace | Prompt Engineering | FastAPI | Streamlit | SQLite | Telegram Bot API | Git | GitHub | Cursor | scikit-learn | XGBoost | Optuna | Pandas | NumPy | Python | SQL | Multi-Agent Systems | Agentic Workflows | Vector Databases | LLM Integration
+GenAI & LLMs | LangChain | LangGraph | RAG | FAISS | Groq | HuggingFace | Prompt Engineering | FastAPI | Streamlit |
+SQLite | Telegram Bot API | Git | GitHub | Cursor | scikit-learn | XGBoost | Optuna | Pandas | NumPy | Python | SQL |
+Multi-Agent Systems | Agentic Workflows | Vector Databases | LLM Integration
 
 $ cat learning.txt
 Advanced AI techniques and systems development.
@@ -33,7 +38,7 @@ $ fortune
 ## 📫 Contact
 
 - 📧 [Email](mailto:rajeshsumathi124@gmail.com)
-- 💼 [LinkedIn](https://linkedin.com/in/linkedin.com/in/rajesh-mohanakumaran/)
+- 💼 [LinkedIn](https://linkedin.com/in/rajesh-mohanakumaran/)
 - 🐙 [GitHub](https://github.com/RajeshMohanakumran)
 
 ---
